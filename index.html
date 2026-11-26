@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lagos Rent Affordability Checker</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <h1 class="title">Lagos Rent Checker</h1>
+
+    <p class="title-text">
+      Find apartments you can afford based on your salary.
+    </p>
+
+    <label for="salary" class="label">Enter Your Monthly Salary (₦)</label>
+
+    <input
+      type="number"
+      id="salary"
+      class="salary"
+      placeholder="Enter your monthly salary"
+    />
+
+    <button id="check" class="check">Check Affordability</button>
+
+    <div id="resultPopup" class="popup">
+      <div class="popup-content">
+        <button id="closePopup" class="close-button">&times;</button>
+
+        <h2>Your Rent Affordability Result</h2>
+
+        <div id="result" class="result"></div>
+      </div>
+    </div>
+
+    <script src="./js/checkIncome.js"></script>
+  </body>
+</html>
